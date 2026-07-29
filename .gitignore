@@ -1,0 +1,22 @@
+# Secrets — never commit these
+.env
+
+# Large/regenerable data — rebuild locally instead
+chroma_db/
+data/pdfs/
+data/split_pdfs/
+jonaki_history.db
+textbook_chunks/
+
+# Logs
+*.log
+logs/
+
+# Tunnel binaries — don't belong in source control
+cloudflared-linux-amd64
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
